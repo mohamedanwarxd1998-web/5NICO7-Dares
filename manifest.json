@@ -1,0 +1,16 @@
+{
+  "name": "5NICO7 Dares",
+  "short_name": "تحديات نيكو",
+  "description": "Random dare generator",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#ff4757",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5NICO7 Dares | تحديات نيكو</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#121212">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+</head>
+<body class="dark">
+    <header>
+        <h1 id="siteTitle"><i class="fa-solid fa-fire"></i> 5NICO7 Dares</h1>
+        <div class="controls">
+            <button id="langToggle" title="Toggle Language">ع / EN</button>
+            <button id="themeToggle" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+            <button id="favBtnList" title="View Favorites"><i class="fa-solid fa-star"></i></button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card-wrapper" id="cardWrapper">
+            <div class="dare-card" id="dareCard">
+                <div class="card-header">
+                    <span class="difficulty" id="dareDifficulty">🔥 Hard</span>
+                    <span class="category" id="dareCategory">Social</span>
+                </div>
+                
+                <div class="card-content">
+                    <h2 class="main-text" id="mainText">Loading...</h2>
+                    <p class="sub-text" id="subText">Please wait...</p>
+                </div>
+
+                <div class="card-footer">
+                    <button class="icon-btn" id="favBtn"><i class="fa-regular fa-star"></i></button>
+                    <button class="icon-btn" id="copyBtn"><i class="fa-regular fa-copy"></i></button>
+                    <button class="icon-btn" id="shareBtn"><i class="fa-solid fa-share-nodes"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <button class="generate-btn" id="generateBtn">
+            <span class="main-btn-text" id="btnMainText">Give me a Dare!</span>
+            <span class="sub-btn-text" id="btnSubText">أعطيني تحدي!</span>
+        </button>
+        <p class="swipe-hint" id="swipeHint">Swipe left/right for next <i class="fa-solid fa-arrow-right-arrow-left"></i></p>
+    </main>
+
+    <div class="modal" id="favModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Favorites</h2>
+                <button class="close-modal" id="closeModalBtn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="favoritesList" class="favorites-list"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js').catch(err => console.log('SW registration failed:', err));
+        }
+    </script>
+</body>
+</html>
