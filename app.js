@@ -9,7 +9,7 @@ const body = document.body;
 const uiTranslations = {
     ar: {
         title: '<i class="fa-solid fa-fire"></i> تحديات نيكو',
-        btnMain: 'إديني تحدي!',
+        btnMain: 'أعطيني تحدي!',
         btnSub: 'Give me a Dare!',
         swipe: 'اسحب يمين/يسار للتالي <i class="fa-solid fa-arrow-right-arrow-left"></i>',
         copyPrefix: 'تحديات نيكو: ',
